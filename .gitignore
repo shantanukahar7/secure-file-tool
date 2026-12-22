@@ -1,0 +1,4 @@
+# never upload encrypted test files or decrypted output
+*.enc
+decrypted_*
+__pycache__/
